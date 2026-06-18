@@ -11,12 +11,12 @@ const Profile = () => {
     {
       title: "Edit Personal Info",
       icon: () => <Ionicons size={24} name='person-outline'/>,
-      route: '/editinfo'
+      route: '/editUser'
     },
     {
       title: "Add Card",
       icon: () => <Ionicons size={24} name='card-outline'/>,
-      route: '/addcard'
+      route: '/addCard'
     },
   ]
 
