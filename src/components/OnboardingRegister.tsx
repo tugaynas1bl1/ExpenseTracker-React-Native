@@ -6,7 +6,8 @@ const OnboardingRegister = ({setStep}) => {
 
         const [formData, setFormData] = useState({
             name: '',
-            lastname: ''
+            lastname: '',
+            profileImage: null
         })
         const [errors, setErrors] = useState({
             nameError: '',

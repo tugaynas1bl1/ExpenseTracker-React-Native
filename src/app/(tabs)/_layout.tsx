@@ -1,8 +1,9 @@
-import { Tabs } from "expo-router";
+import { Tabs, useRouter } from "expo-router";
 import Ionicons from "@expo/vector-icons/Ionicons";
 import { Text, View } from "react-native";
 
 export default function TabsLayout() {
+  const router = useRouter();
   return (
     <Tabs
       screenOptions={{
@@ -59,6 +60,11 @@ export default function TabsLayout() {
 
       <Tabs.Screen
         name="expenses"
+        listeners={{
+          tabPress: () => {
+            router.push("/(tabs)/expenses");
+          },
+        }}
         options={{
           tabBarIcon: ({ focused }) => (
             <View className="bg-transparent rounded-full h-16 w-16 justify-center items-center">
